@@ -53,7 +53,6 @@ const EmployeeTable = () => {
         />
       </div>
 
-      {/* Grid */}
       <div className="ag-theme-quartz custom-grid">
         <AgGridReact
           rowData={rowData}
